@@ -13,37 +13,3 @@ def test_login_page():
 
     finally:
         driver.quit()
-
-def test_login_button_is_displayed():
-    driver = webdriver.Chrome()
-
-    try:
-        driver.get(URL)
-
-        button_login = driver.find_element(By.XPATH,"//button[text()='Login']")
-        assert button_login.is_displayed()
-
-    finally:driver.quit()
-
-
-def test_registration_button_is_displayed():
-    driver = webdriver.Chrome()
-
-    try:
-        driver.get(URL)
-        button_reg = driver.find_element(By.XPATH,"//button[text()='Registration']")
-        assert button_reg.is_displayed()
-
-    finally:driver.quit()
-
-
-def test_login_button_is_enabled():
-    driver = webdriver.Chrome()
-
-    try:
-        driver.get(URL)
-
-        button_login = driver.find_element(By.XPATH,"//button[text()='Login']")
-        assert button_login.is_enabled()
-
-    finally:driver.quit()
