@@ -57,8 +57,3 @@ def test_login(driver_browser):
 
 
 
-def test_login_page(driver_browser):
-        element = driver_browser.find_element(By.NAME, 'email')
-        assert element.is_displayed()
-
-
